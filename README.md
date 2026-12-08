@@ -2,10 +2,9 @@
 
 ## Preview
 
-![Login](./screenshots/login.png)
+
 ![Dashboard](./screenshots/dashboard.png)
 ![Estoque](./screenshots/estoque.png)
-![Solicitações](./screenshots/solicitacoes.png)
 ![Alertas](./screenshots/alertas.png)
 ![Relatórios](./screenshots/relatorios.png)
 
