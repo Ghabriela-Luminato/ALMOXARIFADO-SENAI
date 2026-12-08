@@ -4,8 +4,11 @@
 
 
 ![Dashboard](./screenshots/dashboard.png)
+
 ![Estoque](./screenshots/estoque.png)
+
 ![Alertas](./screenshots/alertas.png)
+
 ![Relatórios](./screenshots/relatorios.png)
 
 Projeto desenvolvido como uma solução de **Sistema de Controle de Almoxarifado para o SENAI**.
