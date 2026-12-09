@@ -155,8 +155,4 @@ O projeto representa a aplicação prática dos conhecimentos adquiridos durante
 
 ## Desenvolvido por
 
-Ghabriela de Oliveira Santos Luminato
-
-E-mail: ghabriela.santosluminato@gmail.com
-
-<img src="https://raw.githubusercontent.com/Ghabriela-Luminato/Dashbaord-Tecnologia-Medica-/main/Logo%20Ghabriela.png" width="200">
+**Ghabriela de Oliveira Santos Luminato**
