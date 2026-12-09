@@ -2,13 +2,16 @@
 
 ## Preview
 
-
+### Dashboard
 ![Dashboard](./screenshots/dashboard.png)
 
+### Estoque
 ![Estoque](./screenshots/estoque.png)
 
+### Alertas
 ![Alertas](./screenshots/alertas.png)
 
+### Relatório de produtividade 
 ![Relatórios](./screenshots/relatorios.png)
 
 Projeto desenvolvido como uma solução de **Sistema de Controle de Almoxarifado para o SENAI**.
